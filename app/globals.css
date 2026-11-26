@@ -22,16 +22,16 @@ footer{padding-bottom:80px}
 .serviceGroup h3{display:flex;align-items:center;gap:18px;margin:0 0 18px;font-family:Georgia,serif;font-size:clamp(25px,3vw,34px);font-weight:400}
 .serviceGroup h3::after{content:"";height:1px;background:#e7d6d8;flex:1}
 .serviceCards{gap:clamp(14px,2vw,24px)}
-.serviceCards article{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:14px;box-shadow:0 6px 16px #45202a0a;transition:border-color .2s,box-shadow .2s}
-.serviceCards article:hover,.serviceCards article:focus-within{border-color:#bc7f8b;box-shadow:0 12px 24px #45202a17}
+.serviceCards buttonrticle{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:14px;box-shadow:0 6px 16px #45202a0a;transition:border-color .2s,box-shadow .2s}
+.serviceCards buttonrticle:hover,.serviceCards buttonrticle:focus-within{border-color:#bc7f8b;box-shadow:0 12px 24px #45202a17}
 .serviceCards img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .serviceCardBody{display:grid;flex:1;grid-template-columns:1fr auto;align-items:start;gap:20px 12px;padding:clamp(16px,2vw,24px)}
 .serviceCards h4{font-family:Georgia,serif;font-weight:400;font-size:clamp(20px,2vw,25px);line-height:1.15;margin:0}
 .serviceCardPrice{display:grid;justify-items:end;gap:3px;margin:0;white-space:nowrap;color:#9c2338;font-size:15px;font-variant-numeric:tabular-nums}
 .serviceCardPrice span{font-size:11px;color:var(--muted)}
-.serviceCards a{display:flex;grid-column:1/-1;justify-content:space-between;align-items:center;gap:10px;min-height:44px;align-self:end;border:1px solid #e7d6d8;border-radius:7px;padding:9px 12px;color:#9c2338;font-size:13px;font-weight:700}
-.serviceCards a:hover{background:#9c2338;border-color:#9c2338;color:white}
-.serviceCards a span{font-size:17px}
+.serviceCards button{display:flex;grid-column:1/-1;justify-content:space-between;align-items:center;gap:10px;min-height:44px;align-self:end;background:transparent;border:1px solid #e7d6d8;border-radius:7px;padding:9px 12px;color:#9c2338;font-size:13px;font-weight:700}
+.serviceCards button:hover{background:#9c2338;border-color:#9c2338;color:white}
+.serviceCards button span{font-size:17px}
 @media(min-width:520px) and (max-width:900px){.serviceCards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 
@@ -98,3 +98,28 @@ footer .brandAccent{color:#fb6274}
 .teamBooking{margin-top:24px}
 @media(max-width:950px){.teamCards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.teamCards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.bookingDialog{width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:clamp(16px,4vw,28px);color:var(--ink);background:var(--paper);border:1px solid #e7d6d8;border-radius:14px}
+.bookingDialog::backdrop{background:#191719a8}
+.bookingDialogHeader{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bookingDialogHeader h2{font-size:clamp(29px,6vw,42px)}
+.bookingClose{flex:none;width:44px;height:44px;border:1px solid #e7d6d8;border-radius:50%;background:transparent;color:var(--ink);font-size:25px}
+.bookingDialog>p{color:var(--muted);font-size:14px;line-height:1.5;margin:12px 0 20px}
+
+.bookingDialog .bookingFields{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bookingDialog .bookingFields input,.bookingDialog .bookingFields select,.bookingDialog .bookingFields textarea{min-height:44px;font-size:16px;border-radius:6px;padding:10px}
+.bookingDialog .bookingFields textarea{min-height:68px}
+.bookingDialog .bookingFields>.btn{min-height:46px;border-radius:6px}
+@media(max-width:520px){.bookingDialog .bookingIdentity{grid-column:1/-1}}
+@media(max-width:350px){.bookingDialog .bookingFields{grid-template-columns:minmax(0,1fr)}}
+
+.servicePicker{min-width:0}
+.servicePicker summary{display:grid;gap:8px;cursor:pointer;list-style:none}
+.servicePicker summary::-webkit-details-marker{display:none}
+.servicePickerLabel{font-size:12px;font-weight:600}
+.servicePickerValue{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:10px;border:1px solid #cfb6bd;border-radius:6px;background:#fffafa;font-size:16px}
+.servicePickerOptions{max-height:min(218px,32dvh);overflow:auto;overscroll-behavior:contain;margin-top:6px;padding:4px;border:1px solid #cfb6bd;border-radius:8px;background:#fffafa}
+.servicePickerGroup p{margin:8px 10px 3px;color:var(--muted);font-size:12px;font-weight:700}
+.servicePickerOptions button{display:block;width:100%;min-height:44px;padding:8px 10px;text-align:left;border:0;border-radius:5px;background:transparent;color:var(--ink);font-size:14px}
+.servicePickerOptions button:hover,.servicePickerOptions button[aria-pressed=true]{background:#f5e7e8;color:#9c2338}
+.servicePickerOptions button:focus-visible{outline-offset:-3px}
